@@ -41,6 +41,8 @@ Install-ChocoPackage "nodejs-lts"; Verify-Installation "node"; Verify-Installati
 Install-ChocoPackage "docker-desktop"; Verify-Installation "docker"
 Install-ChocoPackage "python"; Verify-Installation "pip"
 Install-ChocoPackage "7zip"; Verify-Installation "7z"
+Install-ChocoPackage "googlecloudsdk"; Verify-Installation "gcloud"
+Install-ChocoPackage "kubernetes-cli"; Verify-Installation "kubectl"
 
 # Refresh PATH so new commands are usable
 $env:Path = [System.Environment]::GetEnvironmentVariable("Path", [System.EnvironmentVariableTarget]::Machine)
